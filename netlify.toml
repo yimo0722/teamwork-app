@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NEXT_PUBLIC_SUPABASE_URL = "https://lwxhmheiufndpqxtirwx.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx3eGhtaGVpdWZuZHBxeHRpcnd4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjcwNzk4MzcsImV4cCI6MjA4MjY1NTgzN30.5TLoOZTXR6tmts3QNvRuu43hjUUHzlndzvGPTDNOdnM"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
